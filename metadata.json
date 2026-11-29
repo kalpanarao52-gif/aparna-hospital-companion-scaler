@@ -1,0 +1,6 @@
+{
+  "name": "Aparna – Your Healthcare Companion",
+  "description": "A warm, voice-first bilingual Hindi and English hospital navigation companion that guides patients through registration, departments, labs, and report collection.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
