@@ -74,6 +74,19 @@ Start the application:
 
 npm run dev
 
+Run with Docker Compose
+
+Prerequisite: Docker Desktop must be installed and running.
+
+From the project root folder, run:docker compose up --build
+The application will be available at:
+
+http://localhost:3000
+
+To stop the application, press Ctrl + C in the terminal.
+
+API Key: Set your GEMINI_API_KEY as an environment variable or in a local .env file before starting the application. Never commit your API key or secrets to GitHub.
+
 Our Vision
 
 Aparna aims to make healthcare navigation more accessible through a connected, voice-first assistance network spanning village Primary Health Centres (PHCs), government hospitals and large urban healthcare institutions.
